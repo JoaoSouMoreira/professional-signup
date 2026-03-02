@@ -1,0 +1,6 @@
+full_name,email,phone,company_name,job_title,source
+John Doe,john.doe@example.com,555-0101,Acme Corp,Software Engineer,direct
+Jane Smith,jane.smith@test.co,555-0102,Tech Solutions,Product Manager,partner
+Bob Johnson,bob.j@internal.org,555-0103,Internal Systems,HR Specialist,internal
+Alice Williams,alice.w@demo.net,555-0104,Global Industries,Data Analyst,direct
+Charlie Brown,charlie.b@startup.io,555-0105,NextGen Startups,CTO,partner
