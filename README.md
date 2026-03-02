@@ -101,6 +101,8 @@ npm test
    1. All processing should happen on the backend service. I would personally leverage specialized systems such as OCR (easyocr) to extract text from both text-based and image-based PDF files, optionally I could leverage an LLM with pytorch to analyze resumes and attempt to extract the specific information we would need to build the Professional model, like extracting the job title and company name from their latest experience block among other things.
 2. We woud likely need to secure this application through some sort of authentication system
 3. Integration tests would provide additional validation for both client and server
+4. Allow user to sort by relevant columns on the UI, as we scale we can move the sorting mechanism to the API
+5. Minor UX improvements like showing separate alert/toast components on success and error
 
 
 ## Other Notes
